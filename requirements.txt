@@ -1,0 +1,18 @@
+# Tested direct dependencies (Python 3.13). Gradio brings its own HTTP server.
+gradio==6.31.0
+langgraph==1.2.20
+langgraph-checkpoint==4.3.1
+openai==3.49.0
+simple-salesforce==1.12.10
+playwright==1.65.0
+python-dotenv==1.2.4
+pydantic==2.14.3
+pydantic-settings==2.16.2
+requests==2.34.2
+zeep==4.3.3
+
+# Testing and quality
+pytest==9.2.0
+pytest-asyncio==1.4.1.post1
+ruff==0.17.4
+httpx==0.28.1
